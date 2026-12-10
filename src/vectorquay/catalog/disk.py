@@ -44,6 +44,17 @@ class Catalog:
         records = self.connection.execute(query, (family, limit))
         return [self._version(family, row) for row in records]
 
+    def all_revisions(self, family):
+        query = 'SELECT revision, checksum, document FROM index_edition WHERE family=? ORDER BY revision'
+        return [self._version(family, row) for row in self.connection.execute(query, (family,))]
+
+    def latest_compatible(self, family, encodings):
+        versions = self.all_revisions(family)
+        for version in reversed(versions):
+            if version.edition.encoding in encodings:
+                return version
+        raise KeyError(family)
+
     def families(self):
         return dict(self.connection.execute('SELECT family, MAX(revision) FROM index_edition GROUP BY family ORDER BY family'))
 

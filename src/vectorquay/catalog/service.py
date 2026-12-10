@@ -25,6 +25,12 @@ class Index:
         integer(limit, 'limit', 1, 1000)
         return [entry.document() for entry in self.catalog.history(family, limit)]
 
+    def all_versions(self, family):
+        return self.catalog.all_revisions(token(family, 'family'))
+
+    def latest_compatible(self, family, encodings):
+        return self.catalog.latest_compatible(token(family, 'family'), frozenset(encodings))
+
     def families(self):
         return self.catalog.families()
 

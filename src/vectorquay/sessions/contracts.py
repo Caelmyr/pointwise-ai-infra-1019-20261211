@@ -2,6 +2,8 @@ from dataclasses import dataclass
 
 PROTOCOLS = {'edge-v1': frozenset({'f64', 'i8'}), 'edge-v2': frozenset({'f64', 'i8', 'i8x'})}
 
+DEFAULT_RESIDENT_BUDGET = 112
+
 
 @dataclass(frozen=True)
 class Session:

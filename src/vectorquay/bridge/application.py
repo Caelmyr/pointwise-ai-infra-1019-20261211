@@ -51,6 +51,7 @@ def routes(call, index, readers):
         'POST /plan': lambda: inspect(compile_edition(body)),
         'GET /edition-layouts': lambda: index.inspect_editions(family, call.integer('limit', 20)),
         'POST /preflight': lambda: readers.preflight(body),
+        'POST /deliver': lambda: readers.deliver(body),
         'POST /audits': lambda: readers.lookup_many(body.get('handles')),
         'POST /verify-binary': lambda: verify_binary(body),
         'POST /layout-sweep': lambda: sweep(body),
