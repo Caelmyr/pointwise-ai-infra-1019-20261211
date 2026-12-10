@@ -1,0 +1,40 @@
+{
+  "family": "roadside",
+  "client": "edge-v1",
+  "search": {
+    "queries": {
+      "width": 16,
+      "batches": [
+        [
+          {
+            "key": "side-view",
+            "values": [
+              null,
+              null,
+              1.0,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "valid": "001000000000000000",
+            "stride": 1,
+            "offset": 1
+          }
+        ]
+      ]
+    },
+    "limit": 2
+  }
+}

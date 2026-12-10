@@ -1,0 +1,102 @@
+{
+  "family": "roadside",
+  "vectors": {
+    "width": 16,
+    "batches": [
+      [
+        {
+          "key": "ridge",
+          "values": [
+            null,
+            1000.0,
+            3.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            null
+          ],
+          "valid": "001111111111111110",
+          "stride": 1,
+          "offset": 1
+        }
+      ],
+      [
+        {
+          "key": "bridge",
+          "values": [
+            null,
+            1000.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            null
+          ],
+          "valid": "001111111111111110",
+          "stride": 1,
+          "offset": 1
+        }
+      ]
+    ]
+  },
+  "block_size": 16,
+  "max_error": 0.01,
+  "search": {
+    "queries": {
+      "width": 16,
+      "batches": [
+        [
+          {
+            "key": "side-view",
+            "values": [
+              null,
+              null,
+              1.0,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "valid": "001000000000000000",
+            "stride": 1,
+            "offset": 1
+          }
+        ]
+      ]
+    },
+    "limit": 2
+  }
+}

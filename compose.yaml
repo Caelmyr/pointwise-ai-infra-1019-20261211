@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:21282:8080"
+    volumes:
+      - quay-index:/state
+volumes:
+  quay-index:
